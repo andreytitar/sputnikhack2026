@@ -1,3 +1,9 @@
+# Фото и видео с демонстрацией работы проекта:
+
+## https://disk.yandex.ru/d/K0ZFElHXrFkwEg
+
+
+
 # Орбитальный монитор (Orbit Monitor)
 
 Веб-приложение для визуализации спутников по **TLE**: глобус **CesiumJS**, пропагация **SGP4**, единое модельное время **`simTime` (UTC)**, расчёт позиций в **Web Worker**, сборка **Vite + React + TypeScript**. Деплой — **Docker + nginx** (см. ниже).
