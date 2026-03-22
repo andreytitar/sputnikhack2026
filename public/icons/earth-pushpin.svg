@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 128" width="96" height="128">
+  <!-- AB@8Q 83;K  =86=89 F5=B@ (48, 128); ?@82O7:0 Billboard: verticalOrigin BOTTOM -->
+  <g stroke="#141414" stroke-linejoin="round">
+    <!-- 5B0;;8G5A:0O 83;0 -->
+    <path
+      d="M48 128 L40 58 L56 58 Z"
+      fill="#c5c5ce"
+      stroke-width="1.4"
+    />
+    <!-- @0A=0O ?;0AB8:>20O H;O?:0 -->
+    <ellipse cx="48" cy="44" rx="22" ry="11" fill="#e31f2b" stroke-width="2" />
+    <path
+      d="M26 44 C26 18 70 18 70 44 L70 52 C70 62 26 62 26 52 Z"
+      fill="#e31f2b"
+      stroke-width="2"
+    />
+    <ellipse cx="48" cy="36" rx="20" ry="18" fill="#e31f2b" stroke-width="2" />
+    <!-- ;8: -->
+    <ellipse cx="40" cy="30" rx="6" ry="5" fill="#ffffff" opacity="0.28" stroke="none" />
+  </g>
+</svg>
